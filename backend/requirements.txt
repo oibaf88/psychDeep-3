@@ -5,7 +5,7 @@ sqlalchemy==2.0.35
 psycopg2-binary==2.9.9
 pydantic[email]==2.9.2
 pydantic-settings==2.5.2
-python-jose[cryptography]==3.4.0
+python-jose[cryptography]==3.5.0
 bcrypt==4.2.0
 # Claude remains an optional remote alternative; Gemma 2 is the local default.
 anthropic==0.121.0
